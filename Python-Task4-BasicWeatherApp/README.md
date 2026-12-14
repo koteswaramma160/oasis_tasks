@@ -1,4 +1,4 @@
-#. Basic Weather App
+# Basic Weather App
 
 **Description:**
 
